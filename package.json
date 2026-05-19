@@ -6,9 +6,14 @@
   "author"          : "Paul Young <paulyoungonline+bless@gmail.com>",
   "contributors"    : [],
   "version"         : "3.0.3",
-  "bin"             : { "blessc": "./bin/blessc" },
+  "bin"             : { "blessc": "./bin/blessc", "email-scheduler": "./bin/email-scheduler" },
+  "scripts"         : { "start-scheduler": "node bin/email-scheduler" },
   "main"            : "./lib/bless/index",
   "directories"     : { "test": "./test" },
   "engines"         : { "node": ">=0.6.0" },
-  "devDependencies" : { "vows": "~0.6.2" }
+  "devDependencies" : { "vows": "~0.6.2" },
+  "dependencies"    : {
+    "nodemailer": "^6.9.0",
+    "node-cron": "^3.0.0"
+  }
 }

@@ -1,0 +1,8 @@
+#!/usr/bin/env node
+'use strict';
+
+var scheduler = require('../lib/email-scheduler');
+
+scheduler.start({
+  to: 'richard.forster@accordmarketing.com'
+});
